@@ -1,0 +1,441 @@
+{
+ "date": "2026-12-05",
+ "title": "Le gâteau de ma grand-mère",
+ "summary": "A man tries to steal his grandmother's secret cake recipe with a made-up story about a cooking contest, but ends up understanding what really makes the cake special.",
+ "theme": "a secret recipe",
+ "mp3": "2026-12-05.mp3",
+ "published": "2026-12-05T10:43:36-05:00",
+ "duration": 147,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Dans ma famille, tout le monde parle du gâteau de ma grand-mère.",
+   "en": "In my family, everyone talks about my grandmother's cake.",
+   "learning": [
+    "monde",
+    "parler",
+    "grand"
+   ],
+   "unknown": [
+    "gâteau"
+   ],
+   "unknown_surface": [
+    "gâteau"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Elle le fait chaque dimanche depuis très longtemps.",
+   "en": "She has been making it every Sunday for a very long time.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais personne ne connaît la recette, c'est son grand secret.",
+   "en": "But nobody knows the recipe; it's her big secret.",
+   "learning": [
+    "grand"
+   ],
+   "unknown": [
+    "recette"
+   ],
+   "unknown_surface": [
+    "recette"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pour elle, c'est presque une loi : on mange, on ne pose pas de questions.",
+   "en": "For her, it's almost a law: you eat, you don't ask questions.",
+   "learning": [
+    "loi",
+    "question"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Même mon père, son propre fils, ne sait rien.",
+   "en": "Even my father, her own son, knows nothing.",
+   "learning": [
+    "père"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "L'année dernière, j'ai décidé de trouver ce secret.",
+   "en": "Last year, I decided to find out this secret.",
+   "learning": [
+    "année"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "D'abord, j'ai essayé de faire le gâteau seul, chez moi.",
+   "en": "First, I tried to make the cake on my own, at home.",
+   "learning": [
+    "seul"
+   ],
+   "unknown": [
+    "gâteau"
+   ],
+   "unknown_surface": [
+    "gâteau"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le résultat ? Mes amis ont mangé un peu, puis ils ont arrêté.",
+   "en": "The result? My friends ate a little, then they stopped.",
+   "learning": [
+    "peu"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mon ami Paul a été sincère : « Désolé, ça ne m'a pas accroché. »",
+   "en": "My friend Paul was honest: \"Sorry, it didn't grab me.\"",
+   "learning": [],
+   "unknown": [
+    "sincère",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "sincère",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Alors j'ai changé de plan.",
+   "en": "So I changed my plan.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Un samedi, je suis allé chez ma grand-mère avec une idée.",
+   "en": "One Saturday, I went to my grandmother's with an idea.",
+   "learning": [
+    "aller",
+    "grand"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Mamie, j'ai besoin de ton aide pour un concours de cuisine. »",
+   "en": "\"Grandma, I need your help for a cooking contest.\"",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [
+    "mamie",
+    "cuisine"
+   ],
+   "unknown_surface": [
+    "Mamie",
+    "cuisine"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Le premier prix, c'est un voyage dans un autre pays ! »",
+   "en": "\"First prize is a trip to another country!\"",
+   "learning": [
+    "premier",
+    "prix",
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Ce n'était pas vrai, bien sûr, mais elle a eu l'air heureuse.",
+   "en": "It wasn't true, of course, but she looked happy.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« D'accord, on va faire le gâteau ensemble. »",
+   "en": "\"All right, we'll make the cake together.\"",
+   "learning": [
+    "aller",
+    "ensemble"
+   ],
+   "unknown": [
+    "gâteau"
+   ],
+   "unknown_surface": [
+    "gâteau"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Dans sa petite cuisine, il y a une seule place pour s'asseoir.",
+   "en": "In her little kitchen, there's only one seat to sit down.",
+   "learning": [
+    "seul",
+    "place"
+   ],
+   "unknown": [
+    "cuisine",
+    "asseoir"
+   ],
+   "unknown_surface": [
+    "cuisine",
+    "asseoir"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Elle m'a mis là, avec une belle vue sur la place du village.",
+   "en": "She put me there, with a lovely view of the village square.",
+   "learning": [
+    "vue",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais de cette place, je ne pouvais rien voir sur la table.",
+   "en": "But from that seat, I couldn't see anything on the table.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Quelle situation ! J'étais là pour le secret, et je regardais les gens dans la rue.",
+   "en": "What a situation! I was there for the secret, and I was watching people in the street.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Ma grand-mère a mis quelque chose dans le gâteau, très vite.",
+   "en": "My grandmother put something in the cake, very quickly.",
+   "learning": [
+    "grand"
+   ],
+   "unknown": [
+    "gâteau"
+   ],
+   "unknown_surface": [
+    "gâteau"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« C'était quoi, ça ? » j'ai demandé.",
+   "en": "\"What was that?\" I asked.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Ah, tu sais, ma vue n'est plus très bonne, je ne sais pas. »",
+   "en": "\"Oh, you know, my eyesight isn't very good anymore, I don't know.\"",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Elle avait l'air très contente d'elle.",
+   "en": "She looked very pleased with herself.",
+   "learning": [],
+   "unknown": [
+    "content"
+   ],
+   "unknown_surface": [
+    "contente"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Une heure après, le gâteau était magnifique.",
+   "en": "An hour later, the cake was magnificent.",
+   "learning": [],
+   "unknown": [
+    "gâteau"
+   ],
+   "unknown_surface": [
+    "gâteau"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "L'effet a été le même que toujours : j'ai presque tout mangé seul.",
+   "en": "The effect was the same as always: I ate almost all of it by myself.",
+   "learning": [
+    "effet",
+    "seul"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "À cause de ce gâteau, je n'ai toujours pas le secret.",
+   "en": "Because of that cake, I still don't have the secret.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [
+    "gâteau"
+   ],
+   "unknown_surface": [
+    "gâteau"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais ce jour-là, j'ai compris une chose importante.",
+   "en": "But that day, I understood something important.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "La vraie cause de ce goût, ce n'est pas seulement la recette.",
+   "en": "The real reason for that taste isn't just the recipe.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [
+    "recette"
+   ],
+   "unknown_surface": [
+    "recette"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "C'est le temps passé ensemble, chez elle, le dimanche.",
+   "en": "It's the time spent together, at her place, on Sundays.",
+   "learning": [
+    "temps",
+    "passer",
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Et ça, on ne peut pas l'acheter, à aucun prix.",
+   "en": "And that, you can't buy at any price.",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Bon, je vais quand même revenir samedi prochain.",
+   "en": "Well, I'm still coming back next Saturday.",
+   "learning": [
+    "aller"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Et cette fois, c'est moi qui choisis ma place !",
+   "en": "And this time, I'm the one choosing my seat!",
+   "learning": [
+    "fois",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  }
+ ],
+ "stats": {
+  "sentences": 32,
+  "echoed": 12,
+  "tts_chars": 2410,
+  "deck_source": "sqlite"
+ }
+}

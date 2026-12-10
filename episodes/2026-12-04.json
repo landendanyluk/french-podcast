@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-04",
+ "title": "L'ascenseur en panne",
+ "summary": "When the elevator in her building breaks down, the narrator climbs the stairs with her neighbors and discovers that the breakdown has turned strangers into friends.",
+ "theme": "a broken elevator",
+ "mp3": "2026-12-04.mp3",
+ "published": "2026-12-04T09:53:16-05:00",
+ "duration": 150,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Lundi matin, l'ascenseur de mon immeuble est en panne.",
+   "en": "On Monday morning, the elevator in my building is broken.",
+   "learning": [],
+   "unknown": [
+    "ascenseur",
+    "immeuble",
+    "panne"
+   ],
+   "unknown_surface": [
+    "ascenseur",
+    "immeuble",
+    "panne"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je vis tout en haut, avec une vue magnifique sur la ville.",
+   "en": "I live at the very top, with a magnificent view over the city.",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais ce matin, cette vue a un prix : cent quarante marches.",
+   "en": "But this morning, that view has a price: one hundred and forty steps.",
+   "learning": [
+    "vue",
+    "prix"
+   ],
+   "unknown": [
+    "cent",
+    "quarante"
+   ],
+   "unknown_surface": [
+    "cent",
+    "quarante"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "En bas, tout le monde attend devant la porte, sans savoir quoi faire.",
+   "en": "Downstairs, everyone is waiting by the door, not knowing what to do.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Madame Petit, du troisième, veut absolument connaître la cause du problème.",
+   "en": "Madame Petit, from the third floor, absolutely wants to know the cause of the problem.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« C'est encore les enfants du deuxième ! » dit-elle.",
+   "en": "\"It's the kids from the second floor again!\" she says.",
+   "learning": [
+    "encore"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Monsieur Diallo, un homme qui vient d'un autre pays, n'est pas d'accord.",
+   "en": "Monsieur Diallo, a man who comes from another country, doesn't agree.",
+   "learning": [
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Chez moi, on dit que les choses aussi ont besoin de vacances. »",
+   "en": "\"Where I come from, we say that things need a vacation too.\"",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Madame Petit répond qu'il existe une loi pour ça.",
+   "en": "Madame Petit answers that there's a law for that.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Ils doivent le réparer en vingt-quatre heures, c'est la loi ! »",
+   "en": "\"They have to fix it within twenty-four hours, it's the law!\"",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "réparer"
+   ],
+   "unknown_surface": [
+    "réparer"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Personne ne sait si c'est vrai, mais l'idée nous fait du bien.",
+   "en": "Nobody knows if it's true, but the idea makes us feel better.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Puis le vieux monsieur Bernard arrive avec deux gros sacs de courses.",
+   "en": "Then old Monsieur Bernard arrives with two big bags of groceries.",
+   "learning": [],
+   "unknown": [
+    "sac"
+   ],
+   "unknown_surface": [
+    "sacs"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il vit tout en haut, comme moi, et il a quatre-vingts ans.",
+   "en": "He lives at the very top, like me, and he's eighty years old.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Alors on décide de partir ensemble, à pied, avec ses courses.",
+   "en": "So we decide to go up together, on foot, with his groceries.",
+   "learning": [
+    "partir",
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On s'arrête souvent pour parler un peu.",
+   "en": "We stop often to chat a little.",
+   "learning": [
+    "parler",
+    "peu"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le jeune homme du cinquième nous parle d'un film qu'il a vu hier.",
+   "en": "The young man from the fifth floor tells us about a film he saw yesterday.",
+   "learning": [
+    "parler"
+   ],
+   "unknown": [
+    "cinquième"
+   ],
+   "unknown_surface": [
+    "cinquième"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Tout le monde l'adore, mais moi, ça ne m'a pas accroché. »",
+   "en": "\"Everybody loves it, but it didn't grab me.\"",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [
+    "accroché"
+   ],
+   "unknown_surface": [
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Monsieur Bernard dit qu'à son âge, il a déjà vu pire.",
+   "en": "Monsieur Bernard says that at his age, he's already seen worse.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Pendant la guerre, la vie était beaucoup plus difficile ! »",
+   "en": "\"During the war, life was much harder!\"",
+   "learning": [
+    "beaucoup"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Sur le palier du sixième, il y a juste assez de place pour nous cinq.",
+   "en": "On the sixth-floor landing, there's just enough space for the five of us.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [
+    "palier",
+    "sixième"
+   ],
+   "unknown_surface": [
+    "palier",
+    "sixième"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je dis que la situation est drôle.",
+   "en": "I say the situation is funny.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On vit ici depuis des années, et on ne se connaît pas du tout !",
+   "en": "We've lived here for years, and we don't know each other at all!",
+   "learning": [
+    "année"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Finalement, nous arrivons en haut, rouges mais heureux.",
+   "en": "Finally, we reach the top, red-faced but happy.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Monsieur Bernard nous propose un café chez lui pour nous dire merci.",
+   "en": "Monsieur Bernard offers us coffee at his place to say thank you.",
+   "learning": [],
+   "unknown": [
+    "café"
+   ],
+   "unknown_surface": [
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Depuis sa fenêtre, la vue est encore plus belle que chez moi.",
+   "en": "From his window, the view is even more beautiful than from mine.",
+   "learning": [
+    "vue",
+    "encore"
+   ],
+   "unknown": [
+    "fenêtre"
+   ],
+   "unknown_surface": [
+    "fenêtre"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le soir, l'ascenseur marche de nouveau.",
+   "en": "In the evening, the elevator works again.",
+   "learning": [],
+   "unknown": [
+    "ascenseur"
+   ],
+   "unknown_surface": [
+    "ascenseur"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais l'effet de cette journée est toujours là.",
+   "en": "But the effect of that day is still there.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Maintenant, tout le monde se dit bonjour, et on mange ensemble le dimanche.",
+   "en": "Now everyone says hello, and we eat together on Sundays.",
+   "learning": [
+    "monde",
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Même Madame Petit est devenue plus calme.",
+   "en": "Even Madame Petit has become calmer.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Finalement, cent quarante marches, c'est un petit prix pour trouver des amis.",
+   "en": "In the end, one hundred and forty steps is a small price to pay for making friends.",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [
+    "cent",
+    "quarante"
+   ],
+   "unknown_surface": [
+    "cent",
+    "quarante"
+   ],
+   "echo": true
+  }
+ ],
+ "stats": {
+  "sentences": 30,
+  "echoed": 11,
+  "tts_chars": 2514,
+  "deck_source": "sqlite"
+ }
+}
