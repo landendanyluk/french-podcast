@@ -1,0 +1,447 @@
+{
+ "date": "2026-11-29",
+ "title": "La mauvaise place",
+ "summary": "At a busy café, Claire mistakes a stranger who just wants a seat for her blind date, and the real date arrives in the middle of their conversation.",
+ "theme": "a misunderstanding at a café",
+ "mp3": "2026-11-29.mp3",
+ "published": "2026-11-29T13:00:27-05:00",
+ "duration": 188,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Samedi matin, je suis allée au café de la place, près de chez moi.",
+   "en": "On Saturday morning, I went to the café on the square, near my place.",
+   "learning": [
+    "aller",
+    "place"
+   ],
+   "unknown": [
+    "café"
+   ],
+   "unknown_surface": [
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "J'avais rendez-vous avec Marc, un ami d'une amie, pour un premier café ensemble.",
+   "en": "I had a date with Marc, a friend of a friend, for a first coffee together.",
+   "learning": [
+    "premier",
+    "ensemble"
+   ],
+   "unknown": [
+    "café"
+   ],
+   "unknown_surface": [
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je ne l'avais jamais vu, même pas en photo.",
+   "en": "I had never seen him, not even in a photo.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il y avait beaucoup de monde, mais j'ai trouvé la dernière table libre, avec une belle vue.",
+   "en": "There were lots of people, but I found the last free table, with a lovely view.",
+   "learning": [
+    "beaucoup",
+    "monde",
+    "vue"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Dix minutes plus tard, un homme est arrivé devant ma table avec un grand sourire.",
+   "en": "Ten minutes later, a man came up to my table with a big smile.",
+   "learning": [
+    "grand"
+   ],
+   "unknown": [
+    "sourire"
+   ],
+   "unknown_surface": [
+    "sourire"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Bonjour, je peux prendre cette place ? » m'a-t-il demandé.",
+   "en": "\"Hello, can I take this seat?\" he asked me.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai pensé : voilà Marc !",
+   "en": "I thought: here's Marc!",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Bien sûr, je vous attendais », j'ai répondu.",
+   "en": "\"Of course, I was waiting for you,\" I answered.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il a eu l'air un peu surpris, mais il s'est assis.",
+   "en": "He looked a little surprised, but he sat down.",
+   "learning": [
+    "peu"
+   ],
+   "unknown": [
+    "surprendre",
+    "assis"
+   ],
+   "unknown_surface": [
+    "surpris",
+    "assis"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pour commencer, je lui ai parlé du livre que mon amie m'avait conseillé.",
+   "en": "To start, I talked to him about the book my friend had recommended to me.",
+   "learning": [
+    "parler"
+   ],
+   "unknown": [
+    "conseiller"
+   ],
+   "unknown_surface": [
+    "conseillé"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Je l'ai lu aussi, mais franchement, ça ne m'a pas accroché », a-t-il dit.",
+   "en": "\"I read it too, but honestly, it didn't grab me,\" he said.",
+   "learning": [],
+   "unknown": [
+    "franchement",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "franchement",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Puis il m'a parlé de son travail : il étudie les lois sur l'environnement dans différents pays.",
+   "en": "Then he told me about his job: he studies environmental laws in different countries.",
+   "learning": [
+    "parler",
+    "loi",
+    "pays"
+   ],
+   "unknown": [
+    "étudier"
+   ],
+   "unknown_surface": [
+    "étudie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il voyage beaucoup, il connaît presque le monde entier.",
+   "en": "He travels a lot; he knows almost the whole world.",
+   "learning": [
+    "beaucoup",
+    "monde"
+   ],
+   "unknown": [
+    "entier"
+   ],
+   "unknown_surface": [
+    "entier"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je le trouvais vraiment intéressant, et le café commençait à faire son effet.",
+   "en": "I found him really interesting, and the coffee was starting to take effect.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [
+    "intéressant",
+    "café"
+   ],
+   "unknown_surface": [
+    "intéressant",
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je lui ai même dit : « Mon amie a vraiment bon goût. »",
+   "en": "I even told him: \"My friend really has good taste.\"",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il m'a regardée sans comprendre.",
+   "en": "He looked at me without understanding.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Quelle amie ? » a-t-il demandé.",
+   "en": "\"What friend?\" he asked.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "C'est à ce moment qu'un autre homme est arrivé, tout mouillé, avec un parapluie.",
+   "en": "That's when another man arrived, soaking wet, with an umbrella.",
+   "learning": [],
+   "unknown": [
+    "mouillé",
+    "parapluie"
+   ],
+   "unknown_surface": [
+    "mouillé",
+    "parapluie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Claire ? Désolé, je suis en retard, le train… »",
+   "en": "\"Claire? Sorry, I'm late, the train…\"",
+   "learning": [],
+   "unknown": [
+    "retard"
+   ],
+   "unknown_surface": [
+    "retard"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "J'ai compris la situation tout de suite, et je suis devenue rouge comme une tomate.",
+   "en": "I understood the situation right away, and I turned as red as a tomato.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [
+    "tomate"
+   ],
+   "unknown_surface": [
+    "tomate"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mon « Marc » n'était pas Marc : il avait juste besoin d'une place pour boire son café.",
+   "en": "My \"Marc\" wasn't Marc: he just needed a seat to drink his coffee.",
+   "learning": [
+    "besoin",
+    "place"
+   ],
+   "unknown": [
+    "boire",
+    "café"
+   ],
+   "unknown_surface": [
+    "boire",
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il n'a pas osé me dire non, et c'est la seule cause de toute cette histoire.",
+   "en": "He didn't dare say no to me, and that's the only reason for this whole story.",
+   "learning": [
+    "seul",
+    "cause"
+   ],
+   "unknown": [
+    "osé"
+   ],
+   "unknown_surface": [
+    "osé"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Nous avons beaucoup ri, tous les trois.",
+   "en": "The three of us laughed a lot.",
+   "learning": [
+    "beaucoup",
+    "trois"
+   ],
+   "unknown": [
+    "rire"
+   ],
+   "unknown_surface": [
+    "ri"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Finalement, le vrai Marc s'est assis avec nous, et nous avons passé une heure ensemble.",
+   "en": "In the end, the real Marc sat down with us, and we spent an hour together.",
+   "learning": [
+    "passer",
+    "ensemble"
+   ],
+   "unknown": [
+    "assis"
+   ],
+   "unknown_surface": [
+    "assis"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Au moment de payer, le premier homme a dit : « C'est pour moi, merci pour la place. »",
+   "en": "When it was time to pay, the first man said: \"It's on me, thanks for the seat.\"",
+   "learning": [
+    "premier",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le prix de trois cafés, ce n'est pas cher pour une si bonne histoire.",
+   "en": "The price of three coffees isn't much for such a good story.",
+   "learning": [
+    "prix",
+    "trois"
+   ],
+   "unknown": [
+    "café"
+   ],
+   "unknown_surface": [
+    "cafés"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Depuis, j'ai une nouvelle règle : avant de parler, je demande le nom de la personne.",
+   "en": "Since then, I have a new rule: before talking, I ask the person's name.",
+   "learning": [
+    "parler"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "C'est devenu ma loi personnelle.",
+   "en": "It has become my personal law.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Et le vrai Marc ? Il est gentil, mais, comment dire… ça ne m'a pas accroché.",
+   "en": "And the real Marc? He's nice, but how can I put it… he didn't grab me.",
+   "learning": [
+    "comment"
+   ],
+   "unknown": [
+    "gentil",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "gentil",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Par contre, l'autre homme m'a laissé son numéro.",
+   "en": "On the other hand, the other man left me his number.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  }
+ ],
+ "stats": {
+  "sentences": 30,
+  "echoed": 18,
+  "tts_chars": 3110,
+  "deck_source": "sqlite"
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "date": "2026-12-08",
+ "title": "Un dimanche sous la pluie",
+ "summary": "On a rainy Sunday with nothing planned, a woman gets bored alone until her brother Paul comes over and they spend a surprisingly nice day together.",
+ "theme": "a rainy Sunday with nothing planned",
+ "mp3": "2026-12-08.mp3",
+ "published": "2026-12-08T06:01:22-05:00",
+ "duration": 146,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Ce dimanche, il pleut sur Lyon depuis le matin.",
+   "en": "This Sunday, it has been raining on Lyon since the morning.",
+   "learning": [],
+   "unknown": [
+    "pleuvoir"
+   ],
+   "unknown_surface": [
+    "pleut"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je n'ai aucun projet, aucun ami à voir, rien.",
+   "en": "I have no plans, no friends to see, nothing.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Bon, je reste au lit encore une heure, sans raison.",
+   "en": "Well, I stay in bed another hour, for no reason.",
+   "learning": [
+    "encore"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Puis je regarde la vue depuis ma chambre.",
+   "en": "Then I look at the view from my bedroom.",
+   "learning": [
+    "vue",
+    "chambre"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "D'habitude, la vue est belle : la place, l'église, les gens au marché.",
+   "en": "Usually the view is lovely: the square, the church, the people at the market.",
+   "learning": [
+    "vue",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Aujourd'hui, la place est vide et tout est gris.",
+   "en": "Today, the square is empty and everything is grey.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [
+    "vide",
+    "gris"
+   ],
+   "unknown_surface": [
+    "vide",
+    "gris"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il n'y a personne dans la rue, même pas un chien.",
+   "en": "There's nobody in the street, not even a dog.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je me dis que c'est le moment de lire un bon livre.",
+   "en": "I tell myself it's the time to read a good book.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ouvre un livre sur un homme qui visite chaque pays du monde.",
+   "en": "I open a book about a man who visits every country in the world.",
+   "learning": [
+    "pays",
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Après vingt pages, j'arrête : ça ne m'a pas accroché.",
+   "en": "After twenty pages, I stop: it didn't grab me.",
+   "learning": [],
+   "unknown": [
+    "accroché"
+   ],
+   "unknown_surface": [
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Alors je cherche un film sur internet.",
+   "en": "So I look for a film online.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le premier est l'histoire d'un avocat qui veut changer une loi.",
+   "en": "The first one is the story of a lawyer who wants to change a law.",
+   "learning": [
+    "premier",
+    "loi"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il a gagné un prix important, mais je m'endors au bout de dix minutes.",
+   "en": "It won an important prize, but I fall asleep after ten minutes.",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [
+    "endormir"
+   ],
+   "unknown_surface": [
+    "endors"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Vers midi, mon frère Paul m'appelle.",
+   "en": "Around noon, my brother Paul calls me.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Lui aussi est seul chez lui et il n'a envie de rien.",
+   "en": "He's also alone at home and doesn't feel like doing anything.",
+   "learning": [
+    "seul"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« On mange ensemble ? » demande-t-il.",
+   "en": "\"Shall we eat together?\" he asks.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il arrive une heure plus tard, avec deux pizzas et un jeu.",
+   "en": "He arrives an hour later, with two pizzas and a game.",
+   "learning": [],
+   "unknown": [
+    "pizza"
+   ],
+   "unknown_surface": [
+    "pizzas"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je n'ai pas besoin de sortir, c'est parfait.",
+   "en": "I don't need to go out, it's perfect.",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le jeu est simple : on achète des maisons et on paie le prix fort.",
+   "en": "The game is simple: you buy houses and pay top price.",
+   "learning": [
+    "maison",
+    "prix"
+   ],
+   "unknown": [
+    "paie"
+   ],
+   "unknown_surface": [
+    "paie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul perd tout son argent en une demi-heure.",
+   "en": "Paul loses all his money in half an hour.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il dit que ce n'est pas juste et que la cause, c'est le système.",
+   "en": "He says it's not fair and that the cause is the system.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je ris tellement que j'ai mal au ventre.",
+   "en": "I laugh so much that my stomach hurts.",
+   "learning": [],
+   "unknown": [
+    "ris",
+    "ventre"
+   ],
+   "unknown_surface": [
+    "ris",
+    "ventre"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Ensuite, on regarde des vieilles photos de famille sur son téléphone.",
+   "en": "Then we look at old family photos on his phone.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il y a une photo de nous deux, enfants, en vacances en Espagne.",
+   "en": "There's a photo of the two of us as kids, on holiday in Spain.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Paul a des lunettes énormes, parce qu'il avait une très mauvaise vue.",
+   "en": "Paul has huge glasses, because he had very bad eyesight.",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [
+    "lunette",
+    "énorme"
+   ],
+   "unknown_surface": [
+    "lunettes",
+    "énormes"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Cette photo a un drôle d'effet sur nous.",
+   "en": "This photo has a funny effect on us.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On parle longtemps de nos parents, de l'école, de nos rêves.",
+   "en": "We talk for a long time about our parents, school, our dreams.",
+   "learning": [
+    "parler"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le soir, la pluie s'arrête enfin.",
+   "en": "In the evening, the rain finally stops.",
+   "learning": [],
+   "unknown": [
+    "pluie"
+   ],
+   "unknown_surface": [
+    "pluie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul regarde dehors et dit : « La situation est meilleure, on sort ? »",
+   "en": "Paul looks outside and says: \"The situation is better, shall we go out?\"",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On fait le tour de la place ensemble, sous un ciel presque bleu.",
+   "en": "We walk around the square together, under an almost blue sky.",
+   "learning": [
+    "place",
+    "ensemble"
+   ],
+   "unknown": [
+    "bleu"
+   ],
+   "unknown_surface": [
+    "bleu"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Finalement, un dimanche sans rien de prévu, ce n'est pas si mal.",
+   "en": "In the end, a Sunday with nothing planned isn't so bad.",
+   "learning": [],
+   "unknown": [
+    "prévoir"
+   ],
+   "unknown_surface": [
+    "prévu"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le monde peut attendre lundi.",
+   "en": "The world can wait until Monday.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  }
+ ],
+ "stats": {
+  "sentences": 32,
+  "echoed": 11,
+  "tts_chars": 2313,
+  "deck_source": "sqlite"
+ }
+}

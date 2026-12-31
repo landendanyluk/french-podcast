@@ -1,0 +1,436 @@
+{
+ "date": "2026-12-31",
+ "title": "Le chat de madame Petit",
+ "summary": "A neighbour's cat keeps taking the narrator's favourite seat, and after a few weeks of cat-sitting, the narrator realises the cat has chosen a new home.",
+ "theme": "a neighbour's cat",
+ "mp3": "2026-12-31.mp3",
+ "published": "2026-12-31T06:23:40-05:00",
+ "duration": 165,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Ma voisine, madame Petit, a un chat qui s'appelle Napoléon.",
+   "en": "My neighbour, Madame Petit, has a cat called Napoléon.",
+   "learning": [],
+   "unknown": [
+    "voisiner",
+    "chat"
+   ],
+   "unknown_surface": [
+    "voisine",
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Napoléon pense que le monde entier est à lui, et surtout mon appartement.",
+   "en": "Napoléon thinks the whole world belongs to him, and especially my flat.",
+   "learning": [
+    "monde",
+    "surtout"
+   ],
+   "unknown": [
+    "entier",
+    "appartement"
+   ],
+   "unknown_surface": [
+    "entier",
+    "appartement"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Chaque matin, il arrive chez moi, et je ne sais toujours pas comment il entre.",
+   "en": "Every morning he shows up at my place, and I still don't know how he gets in.",
+   "learning": [
+    "comment"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Puis il prend ma place préférée, sur le fauteuil devant la grande fenêtre.",
+   "en": "Then he takes my favourite seat, the armchair in front of the big window.",
+   "learning": [
+    "place",
+    "grand"
+   ],
+   "unknown": [
+    "préféré",
+    "fauteuil",
+    "fenêtre"
+   ],
+   "unknown_surface": [
+    "préférée",
+    "fauteuil",
+    "fenêtre"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "De là, il a une très belle vue sur la place du village.",
+   "en": "From there, he has a lovely view of the village square.",
+   "learning": [
+    "vue",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Moi, je dois m'asseoir sur une petite chaise dure.",
+   "en": "Me, I have to sit on a hard little chair.",
+   "learning": [],
+   "unknown": [
+    "asseoir",
+    "chaise"
+   ],
+   "unknown_surface": [
+    "asseoir",
+    "chaise"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Un jour, j'ai demandé à madame Petit quelle est la cause de cette situation.",
+   "en": "One day, I asked Madame Petit what the reason for this situation was.",
+   "learning": [
+    "cause",
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Elle m'a répondu : « Il vous aime, c'est tout. Il n'a pas besoin d'autre raison. »",
+   "en": "She answered: \"He loves you, that's all. He doesn't need any other reason.\"",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Selon elle, chez les animaux, c'est la loi : le plus fort prend la meilleure place.",
+   "en": "According to her, among animals it's the law: the strongest takes the best seat.",
+   "learning": [
+    "loi",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le mois dernier, elle est partie trois semaines dans un autre pays, au Canada, voir son fils.",
+   "en": "Last month, she went to another country for three weeks, to Canada, to see her son.",
+   "learning": [
+    "mois",
+    "trois",
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Bien sûr, elle m'a demandé de garder Napoléon.",
+   "en": "Of course, she asked me to look after Napoléon.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai dit oui, parce que c'est difficile de dire non à cette dame.",
+   "en": "I said yes, because it's hard to say no to that lady.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le premier soir, j'ai voulu lire un livre tranquillement.",
+   "en": "The first evening, I wanted to read a book in peace.",
+   "learning": [
+    "premier"
+   ],
+   "unknown": [
+    "tranquillement"
+   ],
+   "unknown_surface": [
+    "tranquillement"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais Napoléon s'est mis sur le livre, juste devant mes yeux.",
+   "en": "But Napoléon sat down on the book, right in front of my eyes.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Bon, le livre, ça ne m'a pas accroché de toute façon.",
+   "en": "Well, the book didn't grab me anyway.",
+   "learning": [],
+   "unknown": [
+    "accroché"
+   ],
+   "unknown_surface": [
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Alors on a regardé un film ensemble à la télé.",
+   "en": "So we watched a film together on TV.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [
+    "télé"
+   ],
+   "unknown_surface": [
+    "télé"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il a dormi pendant tout le film, comme mon ancien mari.",
+   "en": "He slept through the whole film, just like my ex-husband.",
+   "learning": [],
+   "unknown": [
+    "dormir",
+    "mari"
+   ],
+   "unknown_surface": [
+    "dormi",
+    "mari"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le lendemain, j'ai acheté de la nourriture spéciale pour lui.",
+   "en": "The next day, I bought special food for him.",
+   "learning": [],
+   "unknown": [
+    "nourriture",
+    "spéciale"
+   ],
+   "unknown_surface": [
+    "nourriture",
+    "spéciale"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Vu le prix, j'espérais au moins un petit merci.",
+   "en": "Given the price, I was hoping for at least a little thank-you.",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il a mangé deux minutes, puis il est allé dormir sur mon lit.",
+   "en": "He ate for two minutes, then went to sleep on my bed.",
+   "learning": [
+    "aller"
+   ],
+   "unknown": [
+    "dormir"
+   ],
+   "unknown_surface": [
+    "dormir"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pourtant, petit à petit, sa présence a eu un drôle d'effet sur moi.",
+   "en": "And yet, little by little, his presence had a funny effect on me.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je rentrais du travail plus vite, juste pour le voir.",
+   "en": "I came home from work earlier, just to see him.",
+   "learning": [],
+   "unknown": [
+    "rentraire"
+   ],
+   "unknown_surface": [
+    "rentrais"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je lui parlais de ma journée, de mon chef, de la politique.",
+   "en": "I told him about my day, my boss, politics.",
+   "learning": [
+    "parler"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il ne répondait jamais, mais il écoutait mieux que beaucoup de gens.",
+   "en": "He never answered, but he listened better than a lot of people.",
+   "learning": [
+    "beaucoup"
+   ],
+   "unknown": [
+    "écouter"
+   ],
+   "unknown_surface": [
+    "écoutait"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Quand madame Petit est revenue, Napoléon est rentré chez elle sans même me regarder.",
+   "en": "When Madame Petit came back, Napoléon went home without even looking at me.",
+   "learning": [],
+   "unknown": [
+    "revenu",
+    "rentrer"
+   ],
+   "unknown_surface": [
+    "revenue",
+    "rentré"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je dois dire que ça m'a fait un peu mal au cœur.",
+   "en": "I have to say it hurt my feelings a little.",
+   "learning": [
+    "peu"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais le lendemain matin, il était là, à ma place, devant la vue.",
+   "en": "But the next morning, there he was, in my seat, in front of the view.",
+   "learning": [
+    "place",
+    "vue"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Madame Petit m'a dit en riant qu'elle a perdu son chat.",
+   "en": "Madame Petit told me, laughing, that she had lost her cat.",
+   "learning": [],
+   "unknown": [
+    "riant",
+    "chat"
+   ],
+   "unknown_surface": [
+    "riant",
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Moi, je crois qu'il a simplement choisi sa maison.",
+   "en": "Personally, I think he simply chose his home.",
+   "learning": [
+    "maison"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Maintenant, j'ai acheté un deuxième fauteuil, et tout le monde est content.",
+   "en": "Now I've bought a second armchair, and everyone is happy.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [
+    "fauteuil",
+    "content"
+   ],
+   "unknown_surface": [
+    "fauteuil",
+    "content"
+   ],
+   "echo": true
+  }
+ ],
+ "stats": {
+  "sentences": 30,
+  "echoed": 15,
+  "tts_chars": 2764,
+  "deck_source": "sqlite"
+ }
+}

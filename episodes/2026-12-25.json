@@ -1,0 +1,456 @@
+{
+ "date": "2026-12-25",
+ "title": "Un dîner un peu brûlé",
+ "summary": "A host gets so distracted by a talkative guest that he burns the chicken, and the dinner is saved by pizza.",
+ "theme": "a dinner that goes slightly wrong",
+ "mp3": "2026-12-25.mp3",
+ "published": "2026-12-25T08:10:12-05:00",
+ "duration": 191,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Samedi soir, j'ai invité quelques amis chez moi pour manger ensemble.",
+   "en": "On Saturday evening, I invited a few friends over to eat together.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [
+    "invité"
+   ],
+   "unknown_surface": [
+    "invité"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il y avait Julie, son nouveau copain Marc, et mon frère Paul.",
+   "en": "There was Julie, her new boyfriend Marc, and my brother Paul.",
+   "learning": [],
+   "unknown": [
+    "copain"
+   ],
+   "unknown_surface": [
+    "copain"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Ma maison n'est pas grande, mais il y a assez de place pour quatre personnes.",
+   "en": "My house isn't big, but there's enough space for four people.",
+   "learning": [
+    "maison",
+    "grand",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'avais un plan simple : un poulet au four, du vin et un bon dessert.",
+   "en": "I had a simple plan: a roast chicken, some wine and a nice dessert.",
+   "learning": [],
+   "unknown": [
+    "poulet",
+    "four",
+    "vin",
+    "dessert"
+   ],
+   "unknown_surface": [
+    "poulet",
+    "four",
+    "vin",
+    "dessert"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Marc est arrivé le premier, avec des fleurs et un très grand sourire.",
+   "en": "Marc arrived first, with flowers and a huge smile.",
+   "learning": [
+    "premier",
+    "grand"
+   ],
+   "unknown": [
+    "fleur",
+    "sourire"
+   ],
+   "unknown_surface": [
+    "fleurs",
+    "sourire"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il m'a tout de suite parlé de son voyage dans un pays d'Afrique.",
+   "en": "He immediately told me about his trip to a country in Africa.",
+   "learning": [
+    "parler",
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Selon lui, la vue depuis son hôtel était magnifique.",
+   "en": "According to him, the view from his hotel was magnificent.",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Ensuite, il m'a parlé d'un film qui a gagné un prix important.",
+   "en": "Then he told me about a film that won an important prize.",
+   "learning": [
+    "parler",
+    "prix"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je l'ai vu aussi, mais franchement, ça ne m'a pas accroché.",
+   "en": "I saw it too, but honestly, it didn't grab me.",
+   "learning": [],
+   "unknown": [
+    "franchement",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "franchement",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Marc m'a regardé comme si j'avais dit quelque chose de très grave.",
+   "en": "Marc looked at me as if I'd said something really terrible.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Pendant ce temps, j'ai complètement oublié le poulet.",
+   "en": "Meanwhile, I completely forgot about the chicken.",
+   "learning": [
+    "temps"
+   ],
+   "unknown": [
+    "poulet"
+   ],
+   "unknown_surface": [
+    "poulet"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Quand j'ai ouvert le four, il y avait de la fumée partout.",
+   "en": "When I opened the oven, there was smoke everywhere.",
+   "learning": [],
+   "unknown": [
+    "four",
+    "fumée"
+   ],
+   "unknown_surface": [
+    "four",
+    "fumée"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mon frère a dit : « Ah, voilà la cause de cette odeur ! »",
+   "en": "My brother said: \"Ah, so that's the cause of that smell!\"",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [
+    "odeur"
+   ],
+   "unknown_surface": [
+    "odeur"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Tout le monde a ri, sauf moi.",
+   "en": "Everyone laughed, except me.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [
+    "rire"
+   ],
+   "unknown_surface": [
+    "ri"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le poulet était noir et dur comme du bois.",
+   "en": "The chicken was black and as hard as wood.",
+   "learning": [],
+   "unknown": [
+    "poulet"
+   ],
+   "unknown_surface": [
+    "poulet"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Julie a essayé de rester positive : « C'est pas grave, on peut manger le reste. »",
+   "en": "Julie tried to stay positive: \"It's no big deal, we can eat the rest.\"",
+   "learning": [],
+   "unknown": [
+    "positif"
+   ],
+   "unknown_surface": [
+    "positive"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le problème, c'est que le reste, c'était seulement du pain et un peu de fromage.",
+   "en": "The problem was that the rest was just some bread and a little cheese.",
+   "learning": [
+    "peu"
+   ],
+   "unknown": [
+    "pain",
+    "fromage"
+   ],
+   "unknown_surface": [
+    "pain",
+    "fromage"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Marc, très sérieux, nous a expliqué l'effet de la fumée sur la santé.",
+   "en": "Marc, very serious, explained to us the effect of smoke on your health.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [
+    "fumée"
+   ],
+   "unknown_surface": [
+    "fumée"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul a répondu qu'il n'existe aucune loi contre les mauvais cuisiniers.",
+   "en": "Paul replied that there's no law against bad cooks.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "cuisinier"
+   ],
+   "unknown_surface": [
+    "cuisiniers"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Heureusement, sinon je serais en prison depuis longtemps », j'ai dit.",
+   "en": "\"Luckily, otherwise I'd have been in prison for a long time,\" I said.",
+   "learning": [],
+   "unknown": [
+    "heureusement"
+   ],
+   "unknown_surface": [
+    "Heureusement"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pour sauver la situation, Paul a proposé de commander des pizzas.",
+   "en": "To save the situation, Paul suggested ordering pizzas.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [
+    "sauver",
+    "commander",
+    "pizza"
+   ],
+   "unknown_surface": [
+    "sauver",
+    "commander",
+    "pizzas"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On n'avait pas vraiment besoin de voter : tout le monde était d'accord.",
+   "en": "We didn't really need to vote: everyone agreed.",
+   "learning": [
+    "besoin",
+    "monde"
+   ],
+   "unknown": [
+    "voter"
+   ],
+   "unknown_surface": [
+    "voter"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Quarante minutes plus tard, les pizzas sont arrivées, encore chaudes.",
+   "en": "Forty minutes later, the pizzas arrived, still hot.",
+   "learning": [
+    "encore"
+   ],
+   "unknown": [
+    "quarante",
+    "pizza",
+    "chaud"
+   ],
+   "unknown_surface": [
+    "Quarante",
+    "pizzas",
+    "chaudes"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On a mangé autour de la table, les fenêtres ouvertes à cause de l'odeur.",
+   "en": "We ate around the table, with the windows open because of the smell.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [
+    "fenêtre",
+    "odeur"
+   ],
+   "unknown_surface": [
+    "fenêtres",
+    "odeur"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Finalement, c'était une très bonne soirée, peut-être la meilleure de l'année.",
+   "en": "In the end, it was a really good evening, maybe the best of the year.",
+   "learning": [
+    "année"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Marc a même dit que c'étaient les meilleures pizzas du monde.",
+   "en": "Marc even said they were the best pizzas in the world.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [
+    "pizza"
+   ],
+   "unknown_surface": [
+    "pizzas"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il a ajouté, avec un clin d'œil, que mon poulet était aussi une œuvre d'art.",
+   "en": "He added, with a wink, that my chicken was also a work of art.",
+   "learning": [],
+   "unknown": [
+    "ajouter",
+    "clin",
+    "poulet"
+   ],
+   "unknown_surface": [
+    "ajouté",
+    "clin",
+    "poulet"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "La prochaine fois, je commande les pizzas dès le début.",
+   "en": "Next time, I'm ordering the pizzas right from the start.",
+   "learning": [
+    "fois"
+   ],
+   "unknown": [
+    "commande",
+    "pizza"
+   ],
+   "unknown_surface": [
+    "commande",
+    "pizzas"
+   ],
+   "echo": true
+  }
+ ],
+ "stats": {
+  "sentences": 28,
+  "echoed": 22,
+  "tts_chars": 3092,
+  "deck_source": "sqlite"
+ }
+}

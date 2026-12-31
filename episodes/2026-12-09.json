@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-09",
+ "title": "Le chat de madame Morel",
+ "summary": "A man's neighbour's cat keeps stealing his favourite seat, and when he looks after it during her trip abroad, the two become unexpected friends.",
+ "theme": "a neighbour's cat",
+ "mp3": "2026-12-09.mp3",
+ "published": "2026-12-09T06:04:58-05:00",
+ "duration": 142,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Ma voisine, madame Morel, a un chat qui s'appelle Pacha.",
+   "en": "My neighbour, Madame Morel, has a cat called Pacha.",
+   "learning": [],
+   "unknown": [
+    "voisiner",
+    "chat"
+   ],
+   "unknown_surface": [
+    "voisine",
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pacha est gros, noir et blanc, et il pense que tout le monde travaille pour lui.",
+   "en": "Pacha is fat, black and white, and he thinks everyone works for him.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Chaque matin, il entre chez moi quand j'ouvre la porte.",
+   "en": "Every morning, he comes into my place when I open the door.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Puis il prend ma place, la meilleure de la maison.",
+   "en": "Then he takes my seat, the best one in the house.",
+   "learning": [
+    "place",
+    "maison"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "De là, il a une très belle vue sur la place du village.",
+   "en": "From there, he has a lovely view of the village square.",
+   "learning": [
+    "vue",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Moi, je reste à côté, comme un étranger dans ma propre maison.",
+   "en": "As for me, I stay off to the side, like a stranger in my own home.",
+   "learning": [
+    "maison"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Un jour, j'ai voulu lire un livre à ma place, mais ça ne m'a pas accroché.",
+   "en": "One day, I wanted to read a book in my seat, but it didn't grab me.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [
+    "accroché"
+   ],
+   "unknown_surface": [
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "La vraie cause, c'est Pacha : il me regardait avec un œil sérieux, comme un juge.",
+   "en": "The real reason was Pacha: he was watching me with a serious eye, like a judge.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il n'y a pas de loi contre les chats qui prennent la place des gens.",
+   "en": "There's no law against cats who take people's seats.",
+   "learning": [
+    "loi",
+    "place"
+   ],
+   "unknown": [
+    "chat"
+   ],
+   "unknown_surface": [
+    "chats"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "La semaine dernière, madame Morel est venue chez moi.",
+   "en": "Last week, Madame Morel came over to my place.",
+   "learning": [],
+   "unknown": [
+    "venu"
+   ],
+   "unknown_surface": [
+    "venue"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Elle partait deux semaines dans un autre pays, chez sa fille au Canada.",
+   "en": "She was going away for two weeks to another country, to her daughter's in Canada.",
+   "learning": [
+    "partir",
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Vous pouvez garder Pacha ? Il vous aime beaucoup », m'a-t-elle dit.",
+   "en": "\"Can you look after Pacha? He really likes you,\" she told me.",
+   "learning": [
+    "beaucoup"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai dit oui, parce que, en vrai, il vivait déjà chez moi.",
+   "en": "I said yes, because, honestly, he already lived at my place.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Elle m'a donné un gros sac de nourriture pour chat.",
+   "en": "She gave me a big bag of cat food.",
+   "learning": [],
+   "unknown": [
+    "sac",
+    "nourriture",
+    "chat"
+   ],
+   "unknown_surface": [
+    "sac",
+    "nourriture",
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "J'ai regardé le prix : ce chat mange mieux que moi !",
+   "en": "I looked at the price: this cat eats better than I do!",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [
+    "chat"
+   ],
+   "unknown_surface": [
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Les premiers jours, la situation était simple.",
+   "en": "The first few days, the situation was simple.",
+   "learning": [
+    "premier",
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Pacha mangeait, regardait la place, et mangeait encore.",
+   "en": "Pacha ate, looked at the square, and ate some more.",
+   "learning": [
+    "place",
+    "encore"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais le troisième soir, il a commencé à chercher madame Morel partout.",
+   "en": "But on the third evening, he started looking for Madame Morel everywhere.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il restait devant sa porte et il appelait avec une petite voix.",
+   "en": "He stayed in front of her door and called out in a small voice.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Ça m'a fait un drôle d'effet, je dois dire.",
+   "en": "It had a strange effect on me, I must say.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Alors je me suis mis par terre près de lui, devant sa porte.",
+   "en": "So I sat down on the floor next to him, in front of her door.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On est restés là ensemble, sans rien dire, pendant une heure.",
+   "en": "We stayed there together, without saying anything, for an hour.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je crois qu'il avait besoin de compagnie, et moi aussi, peut-être.",
+   "en": "I think he needed company, and maybe I did too.",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Depuis ce soir-là, on regarde la place ensemble chaque matin.",
+   "en": "Since that evening, we look at the square together every morning.",
+   "learning": [
+    "place",
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Lui à sa place, moi à côté de lui.",
+   "en": "Him in his seat, me next to him.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Madame Morel est rentrée hier, très heureuse de retrouver son chat.",
+   "en": "Madame Morel came back yesterday, very happy to see her cat again.",
+   "learning": [],
+   "unknown": [
+    "rentrée",
+    "chat"
+   ],
+   "unknown_surface": [
+    "rentrée",
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pacha est retourné chez elle, mais seulement pendant une heure.",
+   "en": "Pacha went back to her place, but only for an hour.",
+   "learning": [],
+   "unknown": [
+    "retourner"
+   ],
+   "unknown_surface": [
+    "retourné"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Ce matin, il était de nouveau chez moi, à sa place.",
+   "en": "This morning, he was back at my place, in his seat.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Finalement, je pense que j'ai un chat, mais seulement à moitié.",
+   "en": "In the end, I think I have a cat, but only half of one.",
+   "learning": [],
+   "unknown": [
+    "chat"
+   ],
+   "unknown_surface": [
+    "chat"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Et le meilleur, c'est que je ne paie pas sa nourriture !",
+   "en": "And the best part is that I don't pay for his food!",
+   "learning": [],
+   "unknown": [
+    "paie",
+    "nourriture"
+   ],
+   "unknown_surface": [
+    "paie",
+    "nourriture"
+   ],
+   "echo": true
+  }
+ ],
+ "stats": {
+  "sentences": 30,
+  "echoed": 10,
+  "tts_chars": 2369,
+  "deck_source": "sqlite"
+ }
+}

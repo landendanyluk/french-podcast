@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-30",
+ "title": "Le chien du samedi",
+ "summary": "After a casual hello on the village square, a little black dog follows the narrator home and slowly becomes part of his life.",
+ "theme": "a dog that follows you home",
+ "mp3": "2026-12-30.mp3",
+ "published": "2026-12-30T07:00:37-05:00",
+ "duration": 165,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Samedi matin, je rentre du marché avec mon pain et mes légumes.",
+   "en": "Saturday morning, I'm coming home from the market with my bread and my vegetables.",
+   "learning": [],
+   "unknown": [
+    "rentrer",
+    "pain",
+    "légume"
+   ],
+   "unknown_surface": [
+    "rentre",
+    "pain",
+    "légumes"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Sur la place du village, un petit chien noir me regarde.",
+   "en": "On the village square, a little black dog is looking at me.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je lui dis bonjour, comme ça, sans raison.",
+   "en": "I say hello to him, just like that, for no reason.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Grosse erreur : il commence à me suivre.",
+   "en": "Big mistake: he starts following me.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je marche plus vite, il marche plus vite aussi.",
+   "en": "I walk faster, he walks faster too.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je m'arrête, il s'arrête et il s'assoit devant moi.",
+   "en": "I stop, he stops and sits down in front of me.",
+   "learning": [],
+   "unknown": [
+    "asseoir"
+   ],
+   "unknown_surface": [
+    "assoit"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il a l'air de dire : « Alors, on rentre ensemble ? »",
+   "en": "He seems to be saying: \"So, are we going home together?\"",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [
+    "rentrer"
+   ],
+   "unknown_surface": [
+    "rentre"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je lui explique que je n'ai pas besoin d'un chien dans ma vie.",
+   "en": "I explain to him that I don't need a dog in my life.",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il ne comprend pas, ou il fait semblant.",
+   "en": "He doesn't understand, or he pretends not to.",
+   "learning": [],
+   "unknown": [
+    "semblant"
+   ],
+   "unknown_surface": [
+    "semblant"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Devant ma porte, il m'attend comme si c'était sa maison.",
+   "en": "In front of my door, he waits for me as if it were his house.",
+   "learning": [
+    "maison"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Ma voisine, Madame Lefèvre, sort avec son café et voit la situation.",
+   "en": "My neighbor, Madame Lefèvre, comes out with her coffee and sees the situation.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [
+    "voisiner",
+    "café"
+   ],
+   "unknown_surface": [
+    "voisine",
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Oh, il est mignon ! Il a un nom ? » demande-t-elle.",
+   "en": "\"Oh, he's cute! Does he have a name?\" she asks.",
+   "learning": [],
+   "unknown": [
+    "mignon"
+   ],
+   "unknown_surface": [
+    "mignon"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je réponds que je ne le connais pas du tout.",
+   "en": "I answer that I don't know him at all.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Elle rit et dit qu'un chien choisit toujours ses gens, c'est presque une loi de la nature.",
+   "en": "She laughs and says a dog always chooses its people; it's almost a law of nature.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "rit"
+   ],
+   "unknown_surface": [
+    "rit"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je ne sais pas si c'est vrai, mais l'effet est là : je lui donne un peu d'eau.",
+   "en": "I don't know if it's true, but it has an effect: I give him a little water.",
+   "learning": [
+    "effet",
+    "peu"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il boit tout, puis il entre chez moi comme un roi.",
+   "en": "He drinks it all, then walks into my house like a king.",
+   "learning": [],
+   "unknown": [
+    "boire"
+   ],
+   "unknown_surface": [
+    "boit"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il trouve tout de suite la meilleure place : mon fauteuil, avec vue sur le parc.",
+   "en": "He immediately finds the best seat: my armchair, with a view of the park.",
+   "learning": [
+    "place",
+    "vue"
+   ],
+   "unknown": [
+    "fauteuil"
+   ],
+   "unknown_surface": [
+    "fauteuil"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "J'appelle la mairie et je mets une photo sur Facebook.",
+   "en": "I call the town hall and put a photo on Facebook.",
+   "learning": [],
+   "unknown": [
+    "mairie",
+    "mets"
+   ],
+   "unknown_surface": [
+    "mairie",
+    "mets"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Beaucoup de monde répond, mais personne ne connaît ce chien.",
+   "en": "Lots of people reply, but nobody knows this dog.",
+   "learning": [
+    "beaucoup",
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Une femme me propose même un livre sur les chiens.",
+   "en": "One woman even offers me a book about dogs.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Selon elle, c'est le meilleur livre du pays, et il a gagné un prix.",
+   "en": "According to her, it's the best book in the country, and it won a prize.",
+   "learning": [
+    "pays",
+    "prix"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai lu quelques pages, mais franchement, ça ne m'a pas accroché.",
+   "en": "I read a few pages, but honestly, it didn't grab me.",
+   "learning": [],
+   "unknown": [
+    "franchement",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "franchement",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le soir, le chien dort sur mes pieds et ronfle comme mon père.",
+   "en": "In the evening, the dog sleeps on my feet and snores like my father.",
+   "learning": [
+    "père"
+   ],
+   "unknown": [
+    "dormir",
+    "ronfler"
+   ],
+   "unknown_surface": [
+    "dort",
+    "ronfle"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le lendemain, toujours aucun message.",
+   "en": "The next day, still no message.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je vais acheter des croquettes, et je regarde le prix : ce petit chien coûte cher !",
+   "en": "I go buy some kibble, and I look at the price: this little dog is expensive!",
+   "learning": [
+    "aller",
+    "prix"
+   ],
+   "unknown": [
+    "croquette",
+    "coûter"
+   ],
+   "unknown_surface": [
+    "croquettes",
+    "coûte"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais quand je rentre, il saute de joie devant la porte.",
+   "en": "But when I come home, he jumps for joy at the door.",
+   "learning": [],
+   "unknown": [
+    "rentrer",
+    "saute",
+    "joie"
+   ],
+   "unknown_surface": [
+    "rentre",
+    "saute",
+    "joie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Personne ne m'a fait une fête comme ça depuis longtemps.",
+   "en": "Nobody has given me a welcome like that in a long time.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Une semaine plus tard, toujours personne.",
+   "en": "A week later, still nobody.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Alors je décide de lui donner un nom : Bruno.",
+   "en": "So I decide to give him a name: Bruno.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Selon Madame Lefèvre, la cause de tout, c'est mon bonjour sur la place.",
+   "en": "According to Madame Lefèvre, the cause of it all is my hello on the square.",
+   "learning": [
+    "cause",
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Elle a peut-être raison.",
+   "en": "She may be right.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Maintenant, chaque samedi, nous allons au marché ensemble.",
+   "en": "Now, every Saturday, we go to the market together.",
+   "learning": [
+    "aller",
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Et je fais très attention à qui je dis bonjour.",
+   "en": "And I'm very careful about who I say hello to.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  }
+ ],
+ "stats": {
+  "sentences": 33,
+  "echoed": 14,
+  "tts_chars": 2750,
+  "deck_source": "sqlite"
+ }
+}

@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-21",
+ "title": "La mer en plein hiver",
+ "summary": "A woman reluctantly joins her friend Paul for a winter walk by the sea, watches him put his feet in the icy water, and ends up enjoying the calm.",
+ "theme": "a walk on the beach in winter",
+ "mp3": "2026-12-21.mp3",
+ "published": "2026-12-21T10:51:10-05:00",
+ "duration": 177,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Dimanche matin, mon ami Paul m'a appelée : « On va au bord de la mer ? »",
+   "en": "On Sunday morning, my friend Paul called me: \"Shall we go to the seaside?\"",
+   "learning": [
+    "aller"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai répondu non, parce qu'en hiver, il fait froid et il n'y a personne.",
+   "en": "I said no, because in winter it's cold and there's nobody there.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il a dit que c'était exactement pour ça : pas de monde, et la mer juste pour nous.",
+   "en": "He said that was exactly the point: no people, and the sea just for us.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Alors, une heure après, on était ensemble devant l'eau grise, avec nos gros manteaux.",
+   "en": "So an hour later, we were standing together in front of the grey water, in our big coats.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [
+    "griser",
+    "manteau"
+   ],
+   "unknown_surface": [
+    "grise",
+    "manteaux"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "La vue était magnifique : le ciel blanc, les vagues, et pas un seul touriste.",
+   "en": "The view was magnificent: the white sky, the waves, and not a single tourist.",
+   "learning": [
+    "vue",
+    "seul"
+   ],
+   "unknown": [
+    "vaguer",
+    "touriste"
+   ],
+   "unknown_surface": [
+    "vagues",
+    "touriste"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il y avait plein de place pour la voiture ; en été, c'est impossible.",
+   "en": "There was loads of space for the car; in summer, that's impossible.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Paul adore la mer, il dit qu'il a besoin de voir l'eau au moins une fois par mois.",
+   "en": "Paul loves the sea; he says he needs to see the water at least once a month.",
+   "learning": [
+    "besoin",
+    "fois",
+    "mois"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Moi, je préfère le canapé et un bon film, mais bon.",
+   "en": "Me, I prefer the sofa and a good film, but oh well.",
+   "learning": [],
+   "unknown": [
+    "préférer",
+    "canapé"
+   ],
+   "unknown_surface": [
+    "préfère",
+    "canapé"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On a marché pendant une demi-heure, et le vent était si fort que je ne voyais presque rien.",
+   "en": "We walked for half an hour, and the wind was so strong I could hardly see anything.",
+   "learning": [],
+   "unknown": [
+    "vent"
+   ],
+   "unknown_surface": [
+    "vent"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul, lui, parlait de son travail, de politique et d'une nouvelle loi du gouvernement.",
+   "en": "Paul, meanwhile, was talking about his work, about politics and a new government law.",
+   "learning": [
+    "parler",
+    "loi"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je l'ai écouté, mais ça ne m'a pas accroché : j'avais trop froid pour penser.",
+   "en": "I listened to him, but it didn't grab me: I was too cold to think.",
+   "learning": [
+    "trop"
+   ],
+   "unknown": [
+    "écouter",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "écouté",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Ensuite, il a voulu mettre les pieds dans l'eau, pour l'effet sur la santé, selon lui.",
+   "en": "Then he wanted to put his feet in the water, for the health effect, according to him.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai regardé ses pieds devenir rouges, puis presque bleus.",
+   "en": "I watched his feet turn red, then almost blue.",
+   "learning": [],
+   "unknown": [
+    "bleu"
+   ],
+   "unknown_surface": [
+    "bleus"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« C'est bon pour le cœur ! » a-t-il dit, très fier.",
+   "en": "\"It's good for the heart!\" he said, very proud.",
+   "learning": [],
+   "unknown": [
+    "fier"
+   ],
+   "unknown_surface": [
+    "fier"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Sa mère vient de Norvège, un pays où tout le monde fait ça, d'après lui.",
+   "en": "His mother is from Norway, a country where everyone does that, according to him.",
+   "learning": [
+    "pays",
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Moi, je suis restée sur le sable, les mains dans les poches.",
+   "en": "I stayed on the sand, hands in my pockets.",
+   "learning": [],
+   "unknown": [
+    "sable",
+    "poche"
+   ],
+   "unknown_surface": [
+    "sable",
+    "poches"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Puis on a vu un petit café ouvert, avec une très belle situation, juste face à la mer.",
+   "en": "Then we saw a little café that was open, in a lovely location, right facing the sea.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [
+    "café"
+   ],
+   "unknown_surface": [
+    "café"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il n'y avait que deux personnes à l'intérieur, et le patron semblait heureux de nous voir.",
+   "en": "There were only two people inside, and the owner seemed happy to see us.",
+   "learning": [],
+   "unknown": [
+    "patron"
+   ],
+   "unknown_surface": [
+    "patron"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le prix du chocolat chaud était un peu fou : six euros !",
+   "en": "The price of the hot chocolate was a bit crazy: six euros!",
+   "learning": [
+    "prix",
+    "peu"
+   ],
+   "unknown": [
+    "chocolat",
+    "chaud"
+   ],
+   "unknown_surface": [
+    "chocolat",
+    "chaud"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais à cause du froid, j'aurais payé le double sans problème.",
+   "en": "But because of the cold, I would have happily paid double.",
+   "learning": [
+    "cause"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On s'est assis à une table près de la fenêtre, et on a regardé la mer en silence.",
+   "en": "We sat at a table by the window and watched the sea in silence.",
+   "learning": [],
+   "unknown": [
+    "assis",
+    "fenêtre",
+    "silence"
+   ],
+   "unknown_surface": [
+    "assis",
+    "fenêtre",
+    "silence"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul a demandé : « Alors, c'était si mal que ça ? »",
+   "en": "Paul asked: \"So, was it really that bad?\"",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai dit : « Pour moi, non. Pour tes pieds, je ne suis pas sûre. »",
+   "en": "I said: \"For me, no. For your feet, I'm not so sure.\"",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il a ri, et j'ai compris pourquoi il aime tant ce lieu en hiver.",
+   "en": "He laughed, and I understood why he loves this place so much in winter.",
+   "learning": [],
+   "unknown": [
+    "rire"
+   ],
+   "unknown_surface": [
+    "ri"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le monde semble plus calme, plus grand, et on a enfin le temps de parler.",
+   "en": "The world seems calmer, bigger, and you finally have time to talk.",
+   "learning": [
+    "monde",
+    "grand",
+    "temps",
+    "parler"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Sur la route du retour, j'ai proposé de revenir le mois prochain.",
+   "en": "On the road home, I suggested coming back next month.",
+   "learning": [
+    "mois"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais cette fois, c'est moi qui choisis le café, et personne ne met les pieds dans l'eau.",
+   "en": "But this time, I'm choosing the café, and nobody is putting their feet in the water.",
+   "learning": [
+    "fois"
+   ],
+   "unknown": [
+    "café"
+   ],
+   "unknown_surface": [
+    "café"
+   ],
+   "echo": true
+  }
+ ],
+ "stats": {
+  "sentences": 27,
+  "echoed": 14,
+  "tts_chars": 2932,
+  "deck_source": "sqlite"
+ }
+}

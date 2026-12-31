@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-10",
+ "title": "Le chien de la place",
+ "summary": "A man who isn't really a dog person is followed home by a small black dog, and after a week of nobody claiming it, the dog becomes part of his life.",
+ "theme": "a dog that follows you home",
+ "mp3": "2026-12-10.mp3",
+ "published": "2026-12-10T06:01:12-05:00",
+ "duration": 158,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Hier soir, je suis rentré du travail à pied, comme d'habitude.",
+   "en": "Last night, I walked home from work, as usual.",
+   "learning": [],
+   "unknown": [
+    "rentrer"
+   ],
+   "unknown_surface": [
+    "rentré"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Sur la place du quartier, un petit chien noir m'a regardé.",
+   "en": "On the neighborhood square, a little black dog looked at me.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il était assis seul devant le café, sans maître et sans collier.",
+   "en": "He was sitting alone in front of the café, with no owner and no collar.",
+   "learning": [
+    "seul"
+   ],
+   "unknown": [
+    "assis",
+    "café",
+    "collier"
+   ],
+   "unknown_surface": [
+    "assis",
+    "café",
+    "collier"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je lui ai dit bonjour, puis j'ai continué ma route.",
+   "en": "I said hello to him, then I kept going.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mais après quelques minutes, j'ai entendu des petits pas derrière moi.",
+   "en": "But after a few minutes, I heard little footsteps behind me.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le chien me suivait, très calme, comme si on se connaissait depuis longtemps.",
+   "en": "The dog was following me, very calm, as if we'd known each other for ages.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai essayé de lui expliquer la situation : « Écoute, je n'ai pas besoin d'un chien. »",
+   "en": "I tried to explain the situation to him: \"Listen, I don't need a dog.\"",
+   "learning": [
+    "situation",
+    "besoin"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il m'a regardé avec ses grands yeux, et ça a eu un drôle d'effet sur moi.",
+   "en": "He looked at me with his big eyes, and it had a strange effect on me.",
+   "learning": [
+    "grand",
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je ne suis pas un homme qui adore les animaux, en général.",
+   "en": "I'm not a man who loves animals, generally speaking.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Une fois, mon frère m'a montré des vidéos de chiens pendant une heure, et ça ne m'a pas accroché.",
+   "en": "Once, my brother showed me dog videos for an hour, and it didn't grab me.",
+   "learning": [
+    "fois"
+   ],
+   "unknown": [
+    "accroché"
+   ],
+   "unknown_surface": [
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais celui-là était différent, je ne sais pas pour quelle raison.",
+   "en": "But this one was different, I don't know why.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Devant ma porte, j'ai décidé de ne pas le laisser entrer.",
+   "en": "At my door, I decided not to let him in.",
+   "learning": [],
+   "unknown": [
+    "entrer"
+   ],
+   "unknown_surface": [
+    "entrer"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il s'est simplement assis sur le sol et il a attendu.",
+   "en": "He simply sat down on the ground and waited.",
+   "learning": [],
+   "unknown": [
+    "assis"
+   ],
+   "unknown_surface": [
+    "assis"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Dehors, il faisait froid, et la nuit commençait à tomber.",
+   "en": "Outside, it was cold, and night was starting to fall.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je l'ai regardé depuis la fenêtre, car de ma chambre, j'ai une vue parfaite sur la rue.",
+   "en": "I watched him from the window, because from my bedroom I have a perfect view of the street.",
+   "learning": [
+    "chambre",
+    "vue"
+   ],
+   "unknown": [
+    "fenêtre"
+   ],
+   "unknown_surface": [
+    "fenêtre"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il était toujours là, comme un petit garde très sérieux.",
+   "en": "He was still there, like a very serious little guard.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Au bout d'une heure, j'ai ouvert la porte, et il est entré comme chez lui.",
+   "en": "After an hour, I opened the door, and he walked in like he owned the place.",
+   "learning": [],
+   "unknown": [
+    "entrer"
+   ],
+   "unknown_surface": [
+    "entré"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il a tout de suite trouvé la meilleure place sur mon canapé.",
+   "en": "He immediately found the best seat on my couch.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [
+    "canapé"
+   ],
+   "unknown_surface": [
+    "canapé"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le lendemain, j'ai appelé la police pour retrouver son maître.",
+   "en": "The next day, I called the police to find his owner.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le policier m'a expliqué la loi : je dois le garder quelques jours.",
+   "en": "The police officer explained the law to me: I have to keep him for a few days.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "policier"
+   ],
+   "unknown_surface": [
+    "policier"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Puis il a ajouté en riant : « Dans ce pays, les chiens choisissent souvent leur famille. »",
+   "en": "Then he added, laughing: \"In this country, dogs often choose their family.\"",
+   "learning": [
+    "pays"
+   ],
+   "unknown": [
+    "ajouter",
+    "riant"
+   ],
+   "unknown_surface": [
+    "ajouté",
+    "riant"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pendant une semaine, personne ne l'a demandé.",
+   "en": "For a week, nobody asked for him.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "J'ai acheté des croquettes, un collier rouge et un lit pour chien.",
+   "en": "I bought kibble, a red collar and a dog bed.",
+   "learning": [],
+   "unknown": [
+    "croquette",
+    "collier"
+   ],
+   "unknown_surface": [
+    "croquettes",
+    "collier"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le prix de tout ça m'a fait peur, mais je n'ai rien dit.",
+   "en": "The price of all that scared me, but I didn't say anything.",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Maintenant, on marche ensemble une heure chaque matin et chaque soir.",
+   "en": "Now we walk together for an hour every morning and every evening.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Tout le monde dans le quartier le connaît et lui donne quelque chose à manger.",
+   "en": "Everyone in the neighborhood knows him and gives him something to eat.",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je l'ai appelé Prince, parce qu'il vit chez moi comme un roi.",
+   "en": "I named him Prince, because he lives at my place like a king.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Mes amis me demandent souvent quelle est la cause de ce grand changement.",
+   "en": "My friends often ask me what caused this big change.",
+   "learning": [
+    "cause",
+    "grand"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je réponds que ce n'est pas moi qui ai choisi le chien.",
+   "en": "I answer that I'm not the one who chose the dog.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "C'est lui qui m'a choisi, sur une petite place, un soir de novembre.",
+   "en": "He's the one who chose me, on a little square, one November evening.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  }
+ ],
+ "stats": {
+  "sentences": 30,
+  "echoed": 11,
+  "tts_chars": 2725,
+  "deck_source": "sqlite"
+ }
+}

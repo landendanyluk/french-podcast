@@ -1,0 +1,442 @@
+{
+ "date": "2026-12-07",
+ "title": "Le train de nuit",
+ "summary": "Two friends take a night train to the mountains, share a small compartment with two strangers, survive a noisy night and arrive feeling like old friends with everyone.",
+ "theme": "a night train to the mountains",
+ "mp3": "2026-12-07.mp3",
+ "published": "2026-12-07T08:01:16-05:00",
+ "duration": 188,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Vendredi soir, je prends le train de nuit pour aller à la montagne avec mon ami Paul.",
+   "en": "On Friday evening, I take the night train to go to the mountains with my friend Paul.",
+   "learning": [
+    "aller"
+   ],
+   "unknown": [
+    "montagne"
+   ],
+   "unknown_surface": [
+    "montagne"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On a choisi le train à cause du prix : l'avion est vraiment trop cher.",
+   "en": "We chose the train because of the price: the plane is really too expensive.",
+   "learning": [
+    "cause",
+    "prix",
+    "trop"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Et puis Paul dit que c'est meilleur pour l'environnement.",
+   "en": "And besides, Paul says it's better for the environment.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "À la gare, il y a beaucoup de monde, des familles, des enfants, des chiens.",
+   "en": "At the station, there are lots of people, families, children, dogs.",
+   "learning": [
+    "beaucoup",
+    "monde"
+   ],
+   "unknown": [
+    "gare"
+   ],
+   "unknown_surface": [
+    "gare"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le train part à neuf heures, et on trouve nos places assez facilement.",
+   "en": "The train leaves at nine, and we find our seats fairly easily.",
+   "learning": [
+    "place"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "On est dans une petite chambre avec quatre lits.",
+   "en": "We're in a small compartment with four beds.",
+   "learning": [
+    "chambre"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Deux autres personnes sont déjà là : une vieille dame et un jeune homme très sérieux.",
+   "en": "Two other people are already there: an old lady and a very serious young man.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "La dame nous explique tout de suite qu'elle a besoin de calme pour dormir.",
+   "en": "The lady immediately explains that she needs quiet to sleep.",
+   "learning": [
+    "besoin"
+   ],
+   "unknown": [
+    "dormir"
+   ],
+   "unknown_surface": [
+    "dormir"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le jeune homme lit un gros livre sur la loi, parce qu'il a un examen lundi.",
+   "en": "The young man is reading a thick book about law, because he has an exam on Monday.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "examen"
+   ],
+   "unknown_surface": [
+    "examen"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul lui demande si le livre est bien.",
+   "en": "Paul asks him if the book is good.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il répond : « Franchement, ça ne m'a pas accroché, mais je n'ai pas le choix. »",
+   "en": "He answers: \"Honestly, it didn't grab me, but I don't have a choice.\"",
+   "learning": [],
+   "unknown": [
+    "accroché"
+   ],
+   "unknown_surface": [
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Vers dix heures, on décide de dormir.",
+   "en": "Around ten o'clock, we decide to sleep.",
+   "learning": [],
+   "unknown": [
+    "dormir"
+   ],
+   "unknown_surface": [
+    "dormir"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Mais Paul a un petit problème : il fait beaucoup de bruit quand il dort.",
+   "en": "But Paul has a little problem: he makes a lot of noise when he sleeps.",
+   "learning": [
+    "beaucoup"
+   ],
+   "unknown": [
+    "bruit",
+    "dormir"
+   ],
+   "unknown_surface": [
+    "bruit",
+    "dort"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "La situation devient vite difficile.",
+   "en": "The situation quickly becomes difficult.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "La dame tousse, le jeune homme soupire, et moi, je n'ose pas bouger.",
+   "en": "The lady coughs, the young man sighs, and I don't dare move.",
+   "learning": [],
+   "unknown": [
+    "tousser",
+    "soupirer",
+    "ose",
+    "bouger"
+   ],
+   "unknown_surface": [
+    "tousse",
+    "soupire",
+    "ose",
+    "bouger"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Finalement, la dame sort de son sac un truc magique : des bouchons d'oreilles.",
+   "en": "Finally, the lady takes a magic thing out of her bag: earplugs.",
+   "learning": [],
+   "unknown": [
+    "sac",
+    "magique",
+    "bouchon",
+    "oreille"
+   ],
+   "unknown_surface": [
+    "sac",
+    "magique",
+    "bouchons",
+    "oreilles"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Elle m'en donne deux, et l'effet est parfait.",
+   "en": "She gives me two, and the effect is perfect.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je dors enfin comme un bébé.",
+   "en": "At last I sleep like a baby.",
+   "learning": [],
+   "unknown": [
+    "dormir"
+   ],
+   "unknown_surface": [
+    "dors"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Le matin, je me réveille avec le soleil.",
+   "en": "In the morning, I wake up with the sun.",
+   "learning": [],
+   "unknown": [
+    "réveiller"
+   ],
+   "unknown_surface": [
+    "réveille"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Par la fenêtre, la vue est magnifique : des montagnes blanches partout.",
+   "en": "Through the window, the view is magnificent: white mountains everywhere.",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [
+    "fenêtre",
+    "montagne"
+   ],
+   "unknown_surface": [
+    "fenêtre",
+    "montagnes"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On a l'impression d'être dans un autre pays.",
+   "en": "It feels like being in another country.",
+   "learning": [
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le jeune homme ferme son livre et regarde dehors, la bouche ouverte.",
+   "en": "The young man closes his book and looks outside, his mouth open.",
+   "learning": [],
+   "unknown": [
+    "bouche"
+   ],
+   "unknown_surface": [
+    "bouche"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Même lui oublie ses lois pendant un instant.",
+   "en": "Even he forgets his laws for a moment.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "oublie"
+   ],
+   "unknown_surface": [
+    "oublie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On mange ensemble, tous les quatre, avec du café et du pain.",
+   "en": "We eat together, all four of us, with coffee and bread.",
+   "learning": [
+    "ensemble"
+   ],
+   "unknown": [
+    "café",
+    "pain"
+   ],
+   "unknown_surface": [
+    "café",
+    "pain"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "La dame raconte qu'elle fait ce voyage chaque hiver depuis trente ans.",
+   "en": "The lady tells us she has made this trip every winter for thirty years.",
+   "learning": [],
+   "unknown": [
+    "raconter",
+    "trente"
+   ],
+   "unknown_surface": [
+    "raconte",
+    "trente"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Paul, un peu gêné, lui demande pardon pour la nuit.",
+   "en": "Paul, a bit embarrassed, apologizes to her for the night.",
+   "learning": [
+    "peu"
+   ],
+   "unknown": [
+    "gêné",
+    "pardon"
+   ],
+   "unknown_surface": [
+    "gêné",
+    "pardon"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Elle rit : « Mon mari faisait pareil, mais en plus fort ! »",
+   "en": "She laughs: \"My husband did the same, but louder!\"",
+   "learning": [],
+   "unknown": [
+    "rit",
+    "mari"
+   ],
+   "unknown_surface": [
+    "rit",
+    "mari"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Quand le train arrive, on se dit au revoir comme de vieux amis.",
+   "en": "When the train arrives, we say goodbye like old friends.",
+   "learning": [],
+   "unknown": [
+    "revoir"
+   ],
+   "unknown_surface": [
+    "revoir"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Pour moi, ce voyage mérite un prix : le meilleur début de vacances du monde.",
+   "en": "For me, this trip deserves a prize: the best start to a holiday in the world.",
+   "learning": [
+    "prix",
+    "monde"
+   ],
+   "unknown": [
+    "mérite"
+   ],
+   "unknown_surface": [
+    "mérite"
+   ],
+   "echo": true
+  }
+ ],
+ "stats": {
+  "sentences": 29,
+  "echoed": 20,
+  "tts_chars": 3009,
+  "deck_source": "sqlite"
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "date": "2026-12-03",
+ "title": "Un appel du Canada",
+ "summary": "On a boring Saturday evening, Marc gets a surprise call from his old school friend Julien, who has lived in Canada for ten years, and they plan to meet again at their old restaurant.",
+ "theme": "a phone call from an old friend",
+ "mp3": "2026-12-03.mp3",
+ "published": "2026-12-03T11:21:56-05:00",
+ "duration": 172,
+ "learning_words": [
+  {
+   "word": "cause",
+   "translation": "cause / reason"
+  },
+  {
+   "word": "pays",
+   "translation": "country"
+  },
+  {
+   "word": "prix",
+   "translation": "price / prize"
+  },
+  {
+   "word": "vue",
+   "translation": "view / eyesight"
+  },
+  {
+   "word": "effet",
+   "translation": "effect"
+  },
+  {
+   "word": "loi",
+   "translation": "law"
+  },
+  {
+   "word": "ensemble",
+   "translation": "together"
+  },
+  {
+   "word": "place",
+   "translation": "seat / space / square"
+  },
+  {
+   "word": "situation",
+   "translation": "situation / location"
+  },
+  {
+   "word": "monde",
+   "translation": "world / people"
+  },
+  {
+   "word": "besoin",
+   "translation": "need"
+  },
+  {
+   "word": "ça ne m'a pas accroché",
+   "translation": "it didn't grab me / hook me"
+  }
+ ],
+ "learning_words_missing": [
+  "ça ne m'a pas accroché"
+ ],
+ "sentences": [
+  {
+   "fr": "Samedi soir, j'ai commencé un film à la télé, mais ça ne m'a pas accroché.",
+   "en": "On Saturday evening, I started a film on TV, but it didn't grab me.",
+   "learning": [],
+   "unknown": [
+    "télé",
+    "accroché"
+   ],
+   "unknown_surface": [
+    "télé",
+    "accroché"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Alors, quand mon téléphone sonne, je suis plutôt content.",
+   "en": "So when my phone rings, I'm actually pretty happy.",
+   "learning": [],
+   "unknown": [
+    "sonner",
+    "content"
+   ],
+   "unknown_surface": [
+    "sonne",
+    "content"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "C'est un numéro étranger, et je ne connais pas ce code de pays.",
+   "en": "It's a foreign number, and I don't know that country code.",
+   "learning": [
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Allô ? Marc ? C'est Julien ! »",
+   "en": "\"Hello? Marc? It's Julien!\"",
+   "learning": [],
+   "unknown": [
+    "allô"
+   ],
+   "unknown_surface": [
+    "Allô"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Julien ! Mon meilleur ami de l'école, parti au Canada il y a dix ans.",
+   "en": "Julien! My best friend from school, who left for Canada ten years ago.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Je n'ai pas entendu sa voix depuis tellement longtemps.",
+   "en": "I haven't heard his voice in such a long time.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il me dit qu'il revient en France le mois prochain, pour le travail.",
+   "en": "He tells me he's coming back to France next month, for work.",
+   "learning": [
+    "mois"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Tu as besoin d'une place pour dormir ? » je demande tout de suite.",
+   "en": "\"Do you need a place to sleep?\" I ask right away.",
+   "learning": [
+    "besoin",
+    "place"
+   ],
+   "unknown": [
+    "dormir"
+   ],
+   "unknown_surface": [
+    "dormir"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il rit : « Non, merci, mon entreprise paie l'hôtel. »",
+   "en": "He laughs: \"No, thanks, my company is paying for the hotel.\"",
+   "learning": [],
+   "unknown": [
+    "rit",
+    "paie"
+   ],
+   "unknown_surface": [
+    "rit",
+    "paie"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Puis il m'explique sa situation : il est avocat maintenant.",
+   "en": "Then he explains his situation to me: he's a lawyer now.",
+   "learning": [
+    "situation"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il travaille sur une nouvelle loi pour protéger la nature.",
+   "en": "He's working on a new law to protect nature.",
+   "learning": [
+    "loi"
+   ],
+   "unknown": [
+    "protéger"
+   ],
+   "unknown_surface": [
+    "protéger"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Toi, avocat ? À l'école, tu ne respectais aucune règle ! »",
+   "en": "\"You, a lawyer? At school, you didn't follow a single rule!\"",
+   "learning": [],
+   "unknown": [
+    "respecter"
+   ],
+   "unknown_surface": [
+    "respectais"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il dit que c'est à cause de moi : je disais toujours qu'il parlait trop.",
+   "en": "He says it's because of me: I always used to say he talked too much.",
+   "learning": [
+    "cause",
+    "parler",
+    "trop"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Il a même gagné un prix pour son travail, mais il ne veut pas en parler.",
+   "en": "He even won a prize for his work, but he doesn't want to talk about it.",
+   "learning": [
+    "prix",
+    "parler"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Ensuite, il me parle du Québec, de l'hiver et du froid incroyable.",
+   "en": "Then he tells me about Quebec, the winter and the incredible cold.",
+   "learning": [
+    "parler"
+   ],
+   "unknown": [
+    "incroyable"
+   ],
+   "unknown_surface": [
+    "incroyable"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Et toi, tu habites toujours dans ton petit appartement avec vue sur le parking ? »",
+   "en": "\"And you, are you still living in your little flat with a view of the car park?\"",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [
+    "habiter",
+    "appartement",
+    "parking"
+   ],
+   "unknown_surface": [
+    "habites",
+    "appartement",
+    "parking"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Non, j'ai déménagé. Maintenant, j'ai une vue sur la mer ! »",
+   "en": "\"No, I moved. Now I have a sea view!\"",
+   "learning": [
+    "vue"
+   ],
+   "unknown": [
+    "déménager"
+   ],
+   "unknown_surface": [
+    "déménagé"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Bon, on voit la mer seulement depuis la fenêtre de la salle de bain, mais c'est vrai.",
+   "en": "Well, you can only see the sea from the bathroom window, but it's true.",
+   "learning": [],
+   "unknown": [
+    "fenêtre",
+    "bain"
+   ],
+   "unknown_surface": [
+    "fenêtre",
+    "bain"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Il veut qu'on mange ensemble, comme avant, dans notre vieux restaurant sur la place du marché.",
+   "en": "He wants us to eat together, like before, at our old restaurant on the market square.",
+   "learning": [
+    "ensemble",
+    "place"
+   ],
+   "unknown": [
+    "restaurant"
+   ],
+   "unknown_surface": [
+    "restaurant"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Il existe toujours ? Les prix ont sûrement changé. »",
+   "en": "\"Does it still exist? The prices have surely changed.\"",
+   "learning": [
+    "prix"
+   ],
+   "unknown": [
+    "sûrement"
+   ],
+   "unknown_surface": [
+    "sûrement"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« Oui, mais le chef est le même, et sa tarte est toujours la meilleure du monde. »",
+   "en": "\"Yes, but the chef is the same, and his tart is still the best in the world.\"",
+   "learning": [
+    "monde"
+   ],
+   "unknown": [
+    "tarte"
+   ],
+   "unknown_surface": [
+    "tarte"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "On parle pendant une heure, et le temps passe très vite.",
+   "en": "We talk for an hour, and the time goes by very quickly.",
+   "learning": [
+    "parler",
+    "temps"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Après l'appel, je ne retourne pas à mon film.",
+   "en": "After the call, I don't go back to my film.",
+   "learning": [],
+   "unknown": [
+    "retourner"
+   ],
+   "unknown_surface": [
+    "retourne"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Je reste sur le canapé, avec un grand sourire.",
+   "en": "I stay on the sofa with a big smile.",
+   "learning": [
+    "grand"
+   ],
+   "unknown": [
+    "canapé",
+    "sourire"
+   ],
+   "unknown_surface": [
+    "canapé",
+    "sourire"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "Cet appel m'a fait plus d'effet qu'un bon film.",
+   "en": "That call had more of an effect on me than a good film.",
+   "learning": [
+    "effet"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Dix ans, un autre pays, une autre vie, et pourtant rien n'a changé entre nous.",
+   "en": "Ten years, another country, another life, and yet nothing has changed between us.",
+   "learning": [
+    "pays"
+   ],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "Le lendemain, j'appelle le restaurant pour réserver une table pour deux.",
+   "en": "The next day, I call the restaurant to book a table for two.",
+   "learning": [],
+   "unknown": [
+    "restaurant",
+    "réserver"
+   ],
+   "unknown_surface": [
+    "restaurant",
+    "réserver"
+   ],
+   "echo": true
+  },
+  {
+   "fr": "« C'est à quel nom ? » demande la dame.",
+   "en": "\"What name is it under?\" the lady asks.",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  },
+  {
+   "fr": "« Marc et Julien. Comme il y a dix ans. »",
+   "en": "\"Marc and Julien. Like ten years ago.\"",
+   "learning": [],
+   "unknown": [],
+   "unknown_surface": [],
+   "echo": false
+  }
+ ],
+ "stats": {
+  "sentences": 29,
+  "echoed": 17,
+  "tts_chars": 2819,
+  "deck_source": "sqlite"
+ }
+}
